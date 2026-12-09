@@ -1,10 +1,14 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "kr.nyamnyam.defense",
-      "sha256_cert_fingerprints": []
+      "sha256_cert_fingerprints": [
+        "6F:62:E6:C4:A8:C4:F1:2B:FC:1E:AF:8F:DF:79:0C:F8:BD:46:20:DD:19:7D:E9:CD:43:4D:A4:D6:3C:9E:73:3E"
+      ]
     }
   }
 ]
